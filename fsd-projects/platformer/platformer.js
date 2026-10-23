@@ -1,4 +1,4 @@
-$(function () {
+ $(function () {
   // initialize canvas and context when able to
   canvas = document.getElementById("canvas");
   ctx = canvas.getContext("2d");
@@ -27,22 +27,46 @@ $(function () {
     //////////////////////////////////
 
     // TODO 1 - Enable the Grid
-    // toggleGrid();
+  toggleGrid();
 
 
     // TODO 2 - Create Platforms
-
-
+createPlatform(0, 200, 100, 12);
+createPlatform(450, 50, 20, 300);
+createPlatform(250, 350, 350, 20);
+createPlatform(150, 450, 120, 20);
+createPlatform(250, 350, 20, 100);
+createPlatform(150, 450, 20, 170);
+createPlatform(300, 700, 200, 40);
+createPlatform(550, 650, 60, 40);
+createPlatform(650, 600, 60, 40);
+createPlatform(750, 650, 60, 40);
+createPlatform(800, 700, 250, 40);
+createPlatform(1000, 450, 50, 250);
+createPlatform(800, 500, 200, 40);
+createPlatform(700, 400, 50, 30);
+createPlatform(470, 320, 40, 50);
+createPlatform(700, 200, 40, 
+20);
+createPlatform(800, 250, 40, 20);
+createPlatform(900, 300, 40, 20);
+createPlatform(1000, 350, 40, 20);
+createPlatform(1100, 50, 2000, 20);
+createPlatform(1050, 550, 190, 20);
 
 
     // TODO 3 - Create Collectables
-
+createCollectable("database", 100, 250);
+createCollectable("database", 500, 300);
+createCollectable("database", 900, 600);
+createCollectable("database", 1100, 650)
 
 
     
     // TODO 4 - Create Cannons
-
-
+createCannon("right", 200, 1000);
+createCannon("top", 500, 1000);
+createCannon("top", 1000, 1000);
     
     
     //////////////////////////////////
